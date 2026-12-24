@@ -92,6 +92,9 @@ python test_all_companies.py
 python test_filters.py
 python test_api.py
 ```
+## Live Demo
+
+https://filesure-company-search-1.onrender.com
 
 ## Dataset
 
