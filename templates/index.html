@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FileSure | Company Search</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">File<span>Sure</span></div>
+        <div class="nav-label">COMPANY SEARCH</div>
+    </header>
+
+    <main class="container">
+
+        <section class="hero">
+            <p class="eyebrow">INDIAN COMPANY DIRECTORY</p>
+            <h1>Find the company<br><span>you're looking for.</span></h1>
+            <p class="subtitle">
+                Search by company name, previous name or registration number.
+            </p>
+        </section>
+
+        <section class="search-panel">
+            <label for="searchInput">Company name or registration number</label>
+
+            <div class="search-row">
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="e.g. Kaveriya Trading"
+                    
+                >
+                <button id="searchButton" onclick="searchCompanies()">
+                    Search
+                </button>
+            </div>
+
+            <div class="filters">
+                <div>
+                    <label for="stateFilter">State</label>
+                    <select id="stateFilter">
+                        <option value="">All states</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="statusFilter">Company status</label>
+                    <select id="statusFilter">
+                        <option value="">All statuses</option>
+                    </select>
+                </div>
+
+                <button class="clear-button" onclick="clearFilters()">
+                    Clear filters
+                </button>
+            </div>
+        </section>
+
+        <section class="results-section">
+            <div class="results-heading">
+                <h2>Search results</h2>
+                <span id="resultCount"></span>
+            </div>
+
+            <div id="results">
+                <div class="empty-state">
+                    <h3>Ready to search?</h3>
+                    <p>Enter a company name or registration number above.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        FileSure Company Search · Company information from the supplied dataset
+    </footer>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
