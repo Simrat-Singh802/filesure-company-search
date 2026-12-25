@@ -1,0 +1,296 @@
+PS C:\Users\HP\OneDrive\Documents\filesure_company_search> (Set-ExecutionPolicy -Scope Process -ExecutionPolicy RemoteSigned) ; (& c:\Users\HP\OneDrive\Documents\filesure_company_search\venv\Scripts\Activate.ps1)
+(venv) PS C:\Users\HP\OneDrive\Documents\filesure_company_search> python test_search.py
+
+===========================================================================
+SEARCH QUERY: Chandika Textiles Private Limited
+===========================================================================
+Total results found: 5
+
+Result 1
+--------------------------------------------------
+Company Name     : Chandika Textiles Private Limited
+Company Number   : U63241UP2023PTC100000
+Previous Name    : Not available
+State            : Uttar Pradesh
+Status           : Strike Off
+Incorporated     : 2023-07-22
+Paid-up Capital  : 14200000
+Match Score      : 100
+Matched Field    : Current Name
+
+Result 2
+--------------------------------------------------
+Company Name     : Chandika Textiles Private Limited
+Company Number   : U64234WB1998PTC181515
+Previous Name    : Not available
+State            : West Bengal
+Status           : Active
+Incorporated     : 1998-01-04
+Paid-up Capital  : 4200000
+Match Score      : 100
+Matched Field    : Current Name
+
+Result 3
+--------------------------------------------------
+Company Name     : Chandika Textiles Private Limited
+Company Number   : U48131KA2018PTC181652
+Previous Name    : Not available
+State            : Karnataka
+Status           : Active
+Incorporated     : 2018-11-04
+Paid-up Capital  : 45300000
+Match Score      : 100
+Matched Field    : Current Name
+
+Result 4
+--------------------------------------------------
+Company Name     : Chandika Textiles India Private Limited
+Company Number   : U39395MH1999PTC101781
+Previous Name    : Not available
+State            : Maharashtra
+Status           : Active
+Incorporated     : 1999-12-16
+Paid-up Capital  : 10700000
+Match Score      : 93.33
+Matched Field    : Current Name
+
+Result 5
+--------------------------------------------------
+Company Name     : Chandika Textiles India Private Limited
+Company Number   : U70567UP2022PTC176720
+Previous Name    : Not available
+State            : Uttar Pradesh
+Status           : Amalgamated
+Incorporated     : 2022-05-01
+Paid-up Capital  : 41100000
+Match Score      : 93.33
+Matched Field    : Current Name
+
+===========================================================================
+SEARCH QUERY: Chandika Textile
+===========================================================================
+Total results found: 5
+
+Result 1
+--------------------------------------------------
+Company Name     : Chandika Textiles Private Limited
+Company Number   : U63241UP2023PTC100000
+Previous Name    : Not available
+State            : Uttar Pradesh
+Status           : Strike Off
+Incorporated     : 2023-07-22
+Paid-up Capital  : 14200000
+Match Score      : 98.67
+Matched Field    : Current Name
+
+Result 2
+--------------------------------------------------
+Company Name     : Chandika Textiles Private Limited
+Company Number   : U64234WB1998PTC181515
+Previous Name    : Not available
+State            : West Bengal
+Status           : Active
+Incorporated     : 1998-01-04
+Paid-up Capital  : 4200000
+Match Score      : 98.67
+Matched Field    : Current Name
+
+Result 3
+--------------------------------------------------
+Company Name     : Chandika Textiles Private Limited
+Company Number   : U48131KA2018PTC181652
+Previous Name    : Not available
+State            : Karnataka
+Status           : Active
+Incorporated     : 2018-11-04
+Paid-up Capital  : 45300000
+Match Score      : 98.67
+Matched Field    : Current Name
+
+Result 4
+--------------------------------------------------
+Company Name     : Chandika Textiles India Private Limited
+Company Number   : U39395MH1999PTC101781
+Previous Name    : Not available
+State            : Maharashtra
+Status           : Active
+Incorporated     : 1999-12-16
+Paid-up Capital  : 10700000
+Match Score      : 90.22
+Matched Field    : Current Name
+
+Result 5
+--------------------------------------------------
+Company Name     : Chandika Textiles India Private Limited
+Company Number   : U70567UP2022PTC176720
+Previous Name    : Not available
+State            : Uttar Pradesh
+Status           : Amalgamated
+Incorporated     : 2022-05-01
+Paid-up Capital  : 41100000
+Match Score      : 90.22
+Matched Field    : Current Name
+
+===========================================================================
+SEARCH QUERY: Bluepeak Infra Inda Limited
+===========================================================================
+Total results found: 2
+
+Result 1
+--------------------------------------------------
+Company Name     : Bluepeak Infra India Limited
+Company Number   : U26441RJ1988PLC100137
+Previous Name    : Not available
+State            : Rajasthan
+Status           : Active
+Incorporated     : 1988-03-18
+Paid-up Capital  : 1500000
+Match Score      : 98.3
+Matched Field    : Current Name
+
+Result 2
+--------------------------------------------------
+Company Name     : Bluepeak Infra India Private Limited
+Company Number   : U20298TN2003PTC150690
+Previous Name    : Not available
+State            : Tamil Nadu
+Status           : Active
+Incorporated     : 2003-10-21
+Paid-up Capital  : 43800000
+Match Score      : 98.3
+Matched Field    : Current Name
+
+===========================================================================
+SEARCH QUERY: Kaveriya Tradng
+===========================================================================
+Total results found: 6
+
+Result 1
+--------------------------------------------------
+Company Name     : Kaveriya Trading Private Limited
+Company Number   : U34950MH2019PTC101370
+Previous Name    : Not available
+State            : Maharashtra
+Status           : Strike Off
+Incorporated     : 2019-05-11
+Paid-up Capital  : 8500000
+Match Score      : 98.15
+Matched Field    : Current Name
+
+Result 2
+--------------------------------------------------
+Company Name     : Kaveriya Trading Private Limited
+Company Number   : U50182KA1985PTC129592
+Previous Name    : Not available
+State            : Karnataka
+Status           : Strike Off
+Incorporated     : 1985-04-04
+Paid-up Capital  : 14300000
+Match Score      : 98.15
+Matched Field    : Current Name
+
+Result 3
+--------------------------------------------------
+Company Name     : Kaveriya Trading Private Limited
+Company Number   : U36548UP1993PTC155348
+Previous Name    : Rangoliya Steels Pvt Ltd
+State            : Uttar Pradesh
+Status           : Active
+Incorporated     : 1993-05-02
+Paid-up Capital  : 48000000
+Match Score      : 98.15
+Matched Field    : Current Name
+
+Result 4
+--------------------------------------------------
+Company Name     : Kaveriya Trading Private Limited
+Company Number   : U66002MH2011PTC161650
+Previous Name    : Not available
+State            : Maharashtra
+Status           : Under Liquidation
+Incorporated     : 2011-08-08
+Paid-up Capital  : 36500000
+Match Score      : 98.15
+Matched Field    : Current Name
+
+Result 5
+--------------------------------------------------
+Company Name     : Kaveriya Trading Private Limited
+Company Number   : U80190KA2024PTC165760
+Previous Name    : Not available
+State            : Karnataka
+Status           : Active
+Incorporated     : 2024-10-02
+Paid-up Capital  : 36700000
+Match Score      : 98.15
+Matched Field    : Current Name
+
+===========================================================================
+SEARCH QUERY: U63241UP2023PTC100000
+===========================================================================
+Total results found: 1
+
+Result 1
+--------------------------------------------------
+Company Name     : Chandika Textiles Private Limited
+Company Number   : U63241UP2023PTC100000
+Previous Name    : Not available
+State            : Uttar Pradesh
+Status           : Strike Off
+Incorporated     : 2023-07-22
+Paid-up Capital  : 14200000
+Match Score      : 100
+Matched Field    : Company Number
+
+===========================================================================
+SEARCH QUERY: XYZ Unknown Company
+===========================================================================
+Total results found: 0
+No matching companies found.
+
+===========================================================================
+SEARCH QUERY: 
+===========================================================================
+Total results found: 0
+No matching companies found.
+
+
+FILTER TEST
+===========================================================================
+
+===========================================================================
+SEARCH QUERY: Chandika Textiles | Uttar Pradesh | Strike Off
+===========================================================================
+Total results found: 1
+
+Result 1
+--------------------------------------------------
+Company Name     : Chandika Textiles Private Limited
+Company Number   : U63241UP2023PTC100000
+Previous Name    : Not available
+State            : Uttar Pradesh
+Status           : Strike Off
+Incorporated     : 2023-07-22
+Paid-up Capital  : 14200000
+Match Score      : 100
+Matched Field    : Current Name
+
+Query tokens: ['bluepeak', 'infra', 'inda']
+Target tokens: ['bluepeak', 'infra', 'india']
+bluepeak => [('bluepeak', 100.0), ('infra', 15.384615384615385), ('india', 15.384615384615385)]
+infra => [('bluepeak', 15.384615384615385), ('infra', 100.0), ('india', 60.0)]
+inda => [('bluepeak', 16.666666666666664), ('infra', 66.66666666666667), ('india', 88.88888888888889)]
+
+--- KAVERIYA DIAGNOSTIC ---
+Kaveriya Trading India Private Limited | U63583TN2003PTC100274 | Score: 93.33
+Kaveriya Trading Private Limited | U34950MH2019PTC101370 | Score: 100
+Kaveriya Trading Private Limited | U50182KA1985PTC129592 | Score: 100
+Kaveriya Trading Private Limited | U36548UP1993PTC155348 | Score: 100
+Kaveriya Trading Private Limited | U66002MH2011PTC161650 | Score: 100
+Kaveriya Trading Private Limited | U80190KA2024PTC165760 | Score: 100
+
+--- BLUEPEAK DIAGNOSTIC ---
+Bluepeak Infra India Limited | U26441RJ1988PLC100137 | Score: 98.3
+Bluepeak Infra India Private Limited | U20298TN2003PTC150690 | Score: 98.3
+Bluepeak Infra Private Limited | U86225WB2009PTC173706 | Score: 66.67
+(venv) PS C:\Users\HP\OneDrive\Documents\filesure_company_search> 
